@@ -41,7 +41,10 @@ agents = ["agents/dry-audit.md"]
 | `posit-dev-skills` | [posit-dev/skills](https://github.com/posit-dev/skills) | R package development, testing, cli, lifecycle |
 | `marimo-team-skills` | [marimo-team/skills](https://github.com/marimo-team/skills) | Marimo notebook authoring, batch, migration |
 | `anthropics-skills` | [anthropics/skills](https://github.com/anthropics/skills) | Skill creator workbench |
-| `fgcz-skills` | [fgcz/skills](https://github.com/fgcz/skills) | FGCZ infrastructure, B-Fabric, bioinformatics |
+
+FGCZ skills ([fgcz/skills](https://github.com/fgcz/skills)) are not managed here. They come from the
+auto-updating `fgcz-skills` plugin marketplace (`extraKnownMarketplaces` in `~/.claude/settings.json`),
+so their names are prefixed, e.g. `bfabric-lims:bfabric-query`.
 
 ## Plugins
 
