@@ -42,7 +42,9 @@ paths = [
     "anndata-proteomics",
     "design-principles",
     "polymorphism-over-discrimination",
-    "review",
+    "review/multiagent-review",
+    "review/software-manuscript-review",
+    "review/verify-review-findings",
     "skill-development",
     "software-engineering-judgment",
 ]
@@ -62,6 +64,7 @@ paths = [
     "r-lib/r-tidyverse-style",
     "r-lib/r-cran-status",
     "shiny/shiny-r-optimize",
+    "github/pr-description",
 ]
 
 [skills.marimo-team-skills]
